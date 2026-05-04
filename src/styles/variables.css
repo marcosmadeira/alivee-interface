@@ -1,0 +1,61 @@
+:root {
+  /* Brand Colors - Trustworthy Blue */
+  --primary-h: 220;
+  --primary-s: 90%;
+  --primary-l: 52%; /* #0D6EFDish */
+  --color-primary: hsl(var(--primary-h), var(--primary-s), var(--primary-l));
+  --color-primary-hover: hsl(var(--primary-h), var(--primary-s), 45%);
+  --color-primary-light: hsl(var(--primary-h), var(--primary-s), 96%);
+
+  /* Neutrals - Clean and Professional */
+  --color-white: #ffffff;
+  --color-gray-50: #f8fafc;
+  --color-gray-100: #f1f5f9;
+  --color-gray-200: #e2e8f0;
+  --color-gray-300: #cbd5e1;
+  --color-gray-400: #94a3b8;
+  --color-gray-500: #64748b;
+  --color-gray-600: #475569;
+  --color-gray-700: #334155;
+  --color-gray-800: #1e293b;
+  --color-gray-900: #0f172a;
+
+  /* Semantic - Status Colors */
+  --success-h: 142;
+  --success-s: 71%;
+  --success-l: 45%;
+  --color-success: hsl(var(--success-h), var(--success-s), var(--success-l));
+  --color-success-bg: hsl(var(--success-h), var(--success-s), 96%);
+
+  --warning-h: 38;
+  --warning-s: 92%;
+  --warning-l: 50%;
+  --color-warning: hsl(var(--warning-h), var(--warning-s), var(--warning-l));
+  --color-warning-bg: hsl(var(--warning-h), var(--warning-s), 96%);
+
+  --error-h: 0;
+  --error-s: 84%;
+  --error-l: 60%;
+  --color-error: hsl(var(--error-h), var(--error-s), var(--error-l));
+  --color-error-bg: hsl(var(--error-h), var(--error-s), 96%);
+
+  --info-h: 199;
+  --info-s: 89%;
+  --info-l: 48%;
+  --color-info: hsl(var(--info-h), var(--info-s), var(--info-l));
+  --color-info-bg: hsl(var(--info-h), var(--info-s), 96%);
+
+  /* Layout & Spacing */
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-xl: 1rem;
+  --radius-full: 9999px;
+
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+
+  /* Typography */
+  --font-family-sans: 'Inter', system-ui, -apple-system, sans-serif;
+}
